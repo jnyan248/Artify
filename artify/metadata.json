@@ -1,0 +1,6 @@
+{
+  "name": "Camera Tracing and Recording Tool",
+  "description": "An overlay utility that projects translucent reference images over your device's live camera feed, allowing artists to trace drawings onto paper while recording their sessions.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
